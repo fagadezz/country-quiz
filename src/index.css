@@ -1,0 +1,139 @@
+/* Sécurité globale */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Background */
+.bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+}
+
+.bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Header */
+.content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+}
+
+h4 {
+  background-color: rgb(255, 0, 221);
+  width: 110px;
+  height: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+.step {
+  margin-top: 25px;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center; /* 🔴 OBLIGATOIRE */
+  margin: 4px; /* 🔴 rond parfait */
+  color: white;
+  font-weight: bold;
+  border-radius: 50px;
+}
+
+.step.correct {
+  background: rgb(255, 0, 221);
+  color: white;
+}
+
+.progress {
+  display: flex;          /* 🔴 horizontal */
+  justify-content: center;
+  align-items: center;
+  margin-top: 15px;
+}
+
+/* Zone du jeu */
+.game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 50px auto;
+  width: 750px;
+  height: 370px;
+  border-radius: 15px;
+  background-color: rgb(51, 56, 83);
+}
+
+/* Numéros */
+.card {
+}
+
+.card p {
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: rgb(54, 60, 90);
+  color: white;
+}
+
+.card p.correct {
+  background-color: rgb(255, 0, 221);
+  color: white;
+  font-weight: bold;
+}
+
+/* Question */
+h2 {
+  color: white;
+  margin-top: 20px;
+}
+
+/* Boutons */
+.buttons {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+
+  padding: 0 40px;
+}
+
+.buttons button {
+  width: calc(50% - 10px);
+  height: 50px;
+  border-radius: 10px;
+  background-color: rgb(58, 63, 90);
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.buttons button:hover {
+  background-color: rgb(255, 0, 221);
+}
+
+.buttons button.active {
+  background-color: rgb(255, 0, 221);
+}
+
+/* Message */
+.message {
+  margin-top: 15px;
+  font-size: 18px;
+  color: white;
+}
+.finished{
+  margin-top: 150px;
+}
