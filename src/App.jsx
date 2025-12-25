@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import "./App.css";
+import Bgimage from "./assets/resources/bg.jpg";
 
 function App() {
   const [questions, setQuestions] = useState([]);
@@ -88,7 +89,7 @@ function App() {
     <>
       <div className="bg">
         {" "}
-        <img src="src/assets/resources/bg.jpg" alt="bg" />{" "}
+        <img src={Bgimage} alt="bg" />{" "}
       </div>
       {/* Header */}
       <div className="content">
